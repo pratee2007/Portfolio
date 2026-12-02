@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prateek Kumar Singh — Software Developer &amp; B.Tech CSE Student</title>
+    <meta name="description" content="Portfolio of Prateek Kumar Singh, pursuing B.Tech CSE at GLA University (8.0 CGPA). Full-Stack Web Development, Java, and Data Structures &amp; Algorithms.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Subtle Ambient Background -->
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+    <!-- Sticky Navigation -->
+    <header class="site-header" id="top">
+        <div class="nav-shell">
+            <a href="#home" class="brand" aria-label="Prateek Kumar Singh Home">
+                <span class="brand-mark">PKS</span>
+                <span class="brand-text">Prateek<span class="accent-dot">.</span></span>
+            </a>
+
+            <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#learning" class="nav-link">Learning</a>
+                <a href="#education" class="nav-link">Timeline</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#profiles" class="nav-link">Profiles</a>
+                <a href="#contact" class="nav-link nav-link-mobile">Contact</a>
+                <button type="button" class="nav-link nav-link-mobile nav-btn-mobile" data-open-resume>View Resume</button>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Switch light / dark theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                <button type="button" class="btn btn-ghost btn-sm" data-open-resume>Resume</button>
+                <a href="#contact" class="btn btn-primary btn-sm">Let's Talk</a>
+                <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <div class="status-pill">
+                        <span class="pulse-dot"></span>
+                        <span>Pursuing B.Tech CSE · GLA University (2025 – 2029)</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Building clean web apps &amp; solving <span class="gradient-text">algorithmic challenges</span>.
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        I'm <strong>Prateek Kumar Singh</strong>, a Computer Science &amp; Engineering undergraduate focused on Full-Stack Web Development, Java, and Data Structures &amp; Algorithms.
+                    </p>
+
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore Projects
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14M12 5l7 7-7 7"></path>
+                            </svg>
+                        </a>
+                        <button type="button" class="btn btn-ghost" data-open-resume>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                            </svg>
+                            View Resume
+                        </button>
+                        <a href="https://github.com/pratee2007" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+                        <a href="https://leetcode.com/u/prateek_93/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LeetCode</a>
+                    </div>
+
+                    <!-- Compact Quick Intro Card -->
+                    <div class="quick-intro-card" aria-label="Quick introduction">
+                        <div class="qi-item">
+                            <span class="qi-label">Location</span>
+                            <span class="qi-value">Aligarh, 202129</span>
+                        </div>
+                        <div class="qi-item">
+                            <span class="qi-label">Degree &amp; CGPA</span>
+                            <span class="qi-value">B.Tech CSE · 8.0 CGPA</span>
+                        </div>
+                        <div class="qi-item">
+                            <span class="qi-label">Currently Learning</span>
+                            <span class="qi-value">DSA, JavaScript &amp; React</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="portrait-card">
+                        <div class="portrait-frame">
+                            <img src="assets/prateek-portrait.jpg" alt="Prateek Kumar Singh">
+                        </div>
+                        <div class="portrait-caption">
+                            <div>
+                                <p class="portrait-name">Prateek Kumar Singh</p>
+                                <p class="portrait-role">B.Tech CSE · 8.0 CGPA</p>
+                            </div>
+                            <span class="mono-tag">@pratee2007</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">01 / Introduction</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+
+                <div class="about-bento">
+                    <article class="surface-card about-story reveal">
+                        <h3>Turning curiosity into reliable software</h3>
+                        <p>
+                            I am currently pursuing my <strong>B.Tech in Computer Science &amp; Engineering</strong> at <strong>GLA University, Mathura</strong> with an <strong>8.0 CGPA</strong>. My foundation in programming started early in school—scoring <strong>96/100 in Computer Science</strong> and building Python + MySQL projects.
+                        </p>
+                        <p>
+                            Today I practice Data Structures &amp; Algorithms in Java every day (maintaining a <strong>150+ day streak on LeetCode</strong>) while building responsive web applications using HTML, CSS, Bootstrap, JavaScript, React, Node.js, and MySQL.
+                        </p>
+                    </article>
+
+                    <div class="about-highlights reveal">
+                        <div class="surface-card highlight-tile">
+                            <span class="tile-icon">⚡</span>
+                            <h4>Core Focus</h4>
+                            <p>Algorithmic problem solving in Java paired with Full-Stack Web Development.</p>
+                        </div>
+                        <div class="surface-card highlight-tile">
+                            <span class="tile-icon">🎯</span>
+                            <h4>2026 Goal</h4>
+                            <p>Shipping full-stack projects with REST APIs and collaborating on open-source software.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Currently Learning Section -->
+        <section id="learning" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">02 / Growth Tracker</span>
+                    <h2 class="section-title">Currently Learning</h2>
+                    <p class="section-desc">Active engineering topics and core CS tracks I am leveling up right now.</p>
+                </div>
+
+                <div class="learning-grid">
+                    <article class="surface-card learning-card reveal">
+                        <div class="learning-top">
+                            <h3>Java &amp; Data Structures</h3>
+                            <span class="mono-tag">40%</span>
+                        </div>
+                        <p>Array,String and daily LeetCode practice (214+ solved).</p>
+                        <div class="progress-track" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="Java and DSA progress">
+                            <span class="progress-fill" style="width: 40%;"></span>
+                        </div>
+                    </article>
+
+                    <article class="surface-card learning-card reveal">
+                        <div class="learning-top">
+                            <h3>JavaScript &amp; Modern Frontend</h3>
+                            <span class="mono-tag">35%</span>
+                        </div>
+                        <p>Component architecture, state management, responsive UIs, and Bootstrap/CSS layouts.</p>
+                        <div class="progress-track" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100" aria-label="React progress">
+                            <span class="progress-fill" style="width: 35%;"></span>
+                        </div>
+                    </article>
+
+                    <article class="surface-card learning-card reveal">
+                        <div class="learning-top">
+                            <h3>MySQL</h3>
+                            <span class="mono-tag">50%</span>
+                        </div>
+                        <p>relational database queries.</p>
+                        <div class="progress-track" role="progressbar" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100" aria-label="Node.js and MySQL progress">
+                            <span class="progress-fill" style="width: 50%;"></span>
+                        </div>
+                    </article>
+
+                    <article class="surface-card learning-card reveal">
+                        <div class="learning-top">
+                            <h3>Core CS Fundamentals</h3>
+                            <span class="mono-tag">30%</span>
+                        </div>
+                        <p>Operating Systems, DBMS, Computer Networks, Computer Organization</p>
+                        <div class="progress-track" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Core CS progress">
+                            <span class="progress-fill" style="width: 30%;"></span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vertical Timeline: Education & Milestones -->
+        <section id="education" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">03 / Education &amp; Milestones</span>
+                    <h2 class="section-title">Academic &amp; Learning Timeline</h2>
+                    <p class="section-desc">From CBSE school foundations to pursuing B.Tech CSE and full-stack development.</p>
+                </div>
+
+                <div class="timeline">
+                    <!-- Milestone 1: B.Tech -->
+                    <article class="timeline-item reveal">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="surface-card timeline-card">
+                            <div class="timeline-media">
+                                <img src="assets/gla-campus.jpg" alt="GLA University, Mathura campus">
+                            </div>
+                            <div class="timeline-body">
+                                <div class="timeline-meta">
+                                    <span class="mono-tag">2025 – 2029</span>
+                                    <span class="timeline-status">Pursuing · 2nd Year</span>
+                                </div>
+                                <h3>B.Tech in Computer Science &amp; Engineering</h3>
+                                <p class="timeline-place">GLA University, Mathura</p>
+                                <p class="timeline-note">Coursework in Data Structures, DBMS, Operating Systems, Computer Networks, and Java development.</p>
+                                <div class="timeline-badges">
+                                    <span class="score-pill">8.0 CGPA</span>
+                                    <span class="score-sub">150+ Day LeetCode Streak (2026)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Milestone 2: Class 12 -->
+                    <article class="timeline-item reveal">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="surface-card timeline-card">
+                            <div class="timeline-media">
+                                <img src="assets/school-front.jpg" alt="St. Dominic's Academy, Bhooda, Shikohabad campus">
+                            </div>
+                            <div class="timeline-body">
+                                <div class="timeline-meta">
+                                    <span class="mono-tag">2024 – 2025</span>
+                                    <span class="timeline-status">Class XII · CBSE</span>
+                                </div>
+                                <h3>Senior School Certificate Examination</h3>
+                                <p class="timeline-place">St. Dominic's Academy, Shikohabad</p>
+                                <p class="timeline-note">Built a Python &amp; MySQL Bank Management System for the Class XII Computer Science project.</p>
+                                <div class="timeline-badges">
+                                    <span class="score-pill">77.6% Overall</span>
+                                    <span class="score-sub">96/100 in Computer Science (A1)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Milestone 3: Class 10 -->
+                    <article class="timeline-item reveal">
+                        <div class="timeline-dot" aria-hidden="true"></div>
+                        <div class="surface-card timeline-card">
+                            <div class="timeline-media">
+                                <img src="assets/school-front.jpg" alt="St. Dominic's Academy, Bhooda, Shikohabad campus">
+                            </div>
+                            <div class="timeline-body">
+                                <div class="timeline-meta">
+                                    <span class="mono-tag">2022 – 2023</span>
+                                    <span class="timeline-status">Class X · CBSE</span>
+                                </div>
+                                <h3>Secondary School Examination</h3>
+                                <p class="timeline-place">St. Dominic's Academy, Shikohabad</p>
+                                <p class="timeline-note">Built strong analytical foundations in Mathematics and Science.</p>
+                                <div class="timeline-badges">
+                                    <span class="score-pill">85.8% Overall</span>
+                                    <span class="score-sub">92/100 in Mathematics Standard (A1)</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">04 / Selected Work</span>
+                    <h2 class="section-title">Projects</h2>
+                    <p class="section-desc">A selection of projects with previews and links to explore the live sites and source code.</p>
+                </div>
+
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Calculator -->
+                    <article class="surface-card project-card reveal" data-category="web">
+                        <div class="project-preview">
+                            <img class="project-image" src="assets/calculator-project.png" alt="Calculator project screenshot" loading="lazy" decoding="async">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-header">
+                                <h3>Calculator</h3>
+                                <span class="mono-tag">Web</span>
+                            </div>
+                            <p>Browser calculator with live expression preview, keyboard input, and support for basic arithmetic and percentages.</p>
+                            <div class="tech-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://pratee2007.github.io/Calculator/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Website</a>
+                                <a href="https://github.com/pratee2007/Calculator" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Tic-Tac-Toe -->
+                    <article class="surface-card project-card reveal" data-category="web">
+                        <div class="project-preview">
+                            <img class="project-image" src="assets/tic-tac-toe-project.png" alt="Tic-Tac-Toe game screenshot" loading="lazy" decoding="async">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-header">
+                                <h3>Tic-Tac-Toe — Browser Game</h3>
+                                <span class="mono-tag">Web</span>
+                            </div>
+                            <p>
+                                Interactive two-player X/O game built with vanilla JavaScript DOM logic, win-pattern detection across 8 lines, and instant reset.
+                            </p>
+                            <div class="tech-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://pratee2007.github.io/Tic-Tac-Toe/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Play Live</a>
+                                <a href="https://github.com/pratee2007/Tic-Tac-Toe" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- BaZaar -->
+                    <article class="surface-card project-card reveal" data-category="web">
+                        <div class="project-preview">
+                            <img class="project-image" src="https://image.thum.io/get/width/1200/crop/675/noanimate/https://pratee2007.github.io/BaZaar/" alt="BaZaar e-commerce storefront screenshot" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+                        </div>
+                        <div class="project-body">
+                            <div class="project-header">
+                                <h3>BaZaar — E-Commerce Storefront</h3>
+                                <span class="mono-tag">Web</span>
+                            </div>
+                            <p>
+                                E-commerce shopping interface inspired by modern retail marketplaces with category search, navigation bar, and curated product grids.
+                            </p>
+                            <div class="tech-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>Bootstrap</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://pratee2007.github.io/BaZaar/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Website</a>
+                                <a href="https://github.com/pratee2007/BaZaar" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Searchable Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-head-row reveal">
+                    <div class="section-head">
+                        <span class="section-eyebrow">05 / Technical Arsenal</span>
+                        <h2 class="section-title">Searchable Skills</h2>
+                        <p class="section-desc">Filter across languages, full-stack web tools, and core CS subjects.</p>
+                    </div>
+
+                    <div class="skill-search-wrap">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="M21 21l-4.35-4.35"></path>
+                        </svg>
+                        <input type="search" id="skill-search" placeholder="Search skills (Java, React, SQL, OS...)" aria-label="Search skills">
+                    </div>
+                </div>
+
+                <div class="skills-layout" id="skills-layout">
+                    <div class="surface-card skill-group reveal">
+                        <div class="skill-group-head">
+                            <span class="group-badge">Languages</span>
+                            <p>Programming &amp; querying</p>
+                        </div>
+                        <div class="skill-pills">
+                            <span class="skill-pill" data-skill="java dsa oop">Java</span>
+                            <span class="skill-pill" data-skill="python scripting">Python</span>
+                            <span class="skill-pill" data-skill="c programming">C</span>
+                            <span class="skill-pill" data-skill="c++ cpp">C++</span>
+                            <span class="skill-pill" data-skill="javascript js dom">JavaScript</span>
+                            <span class="skill-pill" data-skill="sql mysql database">SQL</span>
+                        </div>
+                    </div>
+
+                    <div class="surface-card skill-group reveal">
+                        <div class="skill-group-head">
+                            <span class="group-badge">Full-Stack &amp; Web</span>
+                            <p>Frontend, backend &amp; data</p>
+                        </div>
+                        <div class="skill-pills">
+                            <span class="skill-pill" data-skill="html html5 web">HTML5</span>
+                            <span class="skill-pill" data-skill="css css3 styling">CSS3</span>
+                            <span class="skill-pill" data-skill="bootstrap ui css">Bootstrap</span>
+                            <span class="skill-pill" data-skill="react frontend">React</span>
+                            <span class="skill-pill" data-skill="mysql database sql">MySQL</span>
+                        </div>
+                    </div>
+
+                    <div class="surface-card skill-group reveal">
+                        <div class="skill-group-head">
+                            <span class="group-badge">Core CS &amp; Tools</span>
+                            <p>Fundamentals &amp; developer workflow</p>
+                        </div>
+                        <div class="skill-pills">
+                            <span class="skill-pill" data-skill="dsa data structures algorithms">DSA</span>
+                            <span class="skill-pill" data-skill="dbms database">DBMS</span>
+                            <span class="skill-pill" data-skill="operating system os">Operating System</span>
+                            <span class="skill-pill" data-skill="computer network networking">Computer Network</span>
+                            <span class="skill-pill" data-skill="computer organization architecture">Computer Organization</span>
+                            <span class="skill-pill" data-skill="git version control">Git</span>
+                            <span class="skill-pill" data-skill="github">GitHub</span>
+                            <span class="skill-pill" data-skill="vs code vscode">VS Code</span>
+                            <span class="skill-pill" data-skill="intellij idea java">IntelliJ IDEA</span>
+                            <span class="skill-pill" data-skill="wsl linux terminal">WSL &amp; Linux</span>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="skills-empty hidden" id="skills-empty">No matching skills found. Try searching for Java, React, SQL, or Linux.</p>
+            </div>
+        </section>
+
+        <!-- Coding Profiles Section -->
+        <section id="profiles" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">06 / Problem Solving &amp; Community</span>
+                    <h2 class="section-title">Coding Profiles</h2>
+                </div>
+
+                <div class="profiles-grid">
+                    <!-- Scannable LeetCode Card -->
+                    <a href="https://leetcode.com/u/prateek_93/" target="_blank" rel="noopener noreferrer" class="surface-card profile-card leetcode-card reveal">
+                        <div class="profile-top">
+                            <div class="profile-identity">
+                                <img class="platform-logo" src="assets/leetcode.png" alt="" aria-hidden="true">
+                                <div>
+                                    <h3>LeetCode</h3>
+                                    <span class="mono-tag">@prateek_93</span>
+                                </div>
+                            </div>
+                            <span class="external-arrow">↗</span>
+                        </div>
+
+                        <div class="lc-hero-stat">
+                            <div>
+                                <span class="lc-big-num">214</span>
+                                <span class="lc-big-lbl">Total Problems Solved</span>
+                            </div>
+                            <div class="lc-badges-wrap">
+                                <span class="streak-pill">150+ Day Streak</span>
+                                <span class="streak-pill">100 Days Badge 2026</span>
+                            </div>
+                        </div>
+
+                        <div class="lc-breakdown">
+                            <div class="lc-bar" aria-label="Solved breakdown: 157 Easy, 53 Medium, 4 Hard">
+                                <span class="bar-easy" style="width: 73.4%;"></span>
+                                <span class="bar-med" style="width: 24.8%;"></span>
+                                <span class="bar-hard" style="width: 1.8%;"></span>
+                            </div>
+                            <div class="lc-diff-grid">
+                                <div class="diff-box diff-easy">
+                                    <span class="diff-label">Easy</span>
+                                    <span class="diff-val">157</span>
+                                </div>
+                                <div class="diff-box diff-med">
+                                    <span class="diff-label">Medium</span>
+                                    <span class="diff-val">53</span>
+                                </div>
+                                <div class="diff-box diff-hard">
+                                    <span class="diff-label">Hard</span>
+                                    <span class="diff-val">4</span>
+                                </div>
+                            </div>
+                        </div>
+                    </a>
+
+                    <!-- GitHub Card -->
+                    <a href="https://github.com/pratee2007" target="_blank" rel="noopener noreferrer" class="surface-card profile-card reveal">
+                        <div class="profile-top">
+                            <div class="profile-identity">
+                                <img class="platform-logo" src="assets/git%20hub.png" alt="" aria-hidden="true">
+                                <div>
+                                    <h3>GitHub</h3>
+                                    <span class="mono-tag">@pratee2007</span>
+                                </div>
+                            </div>
+                            <span class="external-arrow">↗</span>
+                        </div>
+                        <p class="profile-desc">
+                            12+ public repositories spanning web interfaces (BaZaar, Tic-Tac-Toe, Grocery Billing), Java DSA practice, Python + MySQL systems, and C games.
+                        </p>
+                        <div class="profile-cta-text">Explore repositories →</div>
+                    </a>
+
+                    <!-- LinkedIn Card -->
+                    <a href="https://www.linkedin.com/in/prateek-kumar-singh-58228b386/" target="_blank" rel="noopener noreferrer" class="surface-card profile-card reveal">
+                        <div class="profile-top">
+                            <div class="profile-identity">
+                                <svg class="platform-logo linkedin-logo" viewBox="0 0 56 56" aria-hidden="true">
+                                    <rect width="56" height="56" rx="14" fill="#0A66C2"></rect>
+                                    <circle cx="17" cy="18" r="3" fill="#fff"></circle>
+                                    <path d="M14 23h6v19h-6zm10 0h6v2.6c1.4-2 3.4-3.2 6.3-3.2 6.3 0 7.7 4.1 7.7 9.4V42h-6v-9.1c0-2.8-.1-6.3-3.9-6.3s-4.5 3-4.5 6.1V42h-6z" fill="#fff"></path>
+                                </svg>
+                                <div>
+                                    <h3>LinkedIn</h3>
+                                    <span class="mono-tag">Prateek Kumar Singh</span>
+                                </div>
+                            </div>
+                            <span class="external-arrow">↗</span>
+                        </div>
+                        <p class="profile-desc">
+                            Open to software engineering internships, student developer teams, hackathons, and full-stack project collaborations.
+                        </p>
+                        <div class="profile-cta-text">Connect on LinkedIn →</div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="surface-card contact-panel reveal">
+                    <div class="contact-info">
+                        <span class="section-eyebrow">07 / Get in Touch</span>
+                        <h2>Let's connect and build together.</h2>
+                        <p>
+                            Have an internship, project idea, or collaboration in mind? Reach out directly via phone, email, or any social profile below.
+                        </p>
+
+                        <div class="contact-methods">
+                            <div class="contact-row">
+                                <div>
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:prateekkumarsingh321@gmail.com" class="contact-value">prateekkumarsingh321@gmail.com</a>
+                                </div>
+                                <button type="button" class="copy-btn" data-copy="prateekkumarsingh321@gmail.com" data-default-label="Copy">Copy</button>
+                            </div>
+
+                            <div class="contact-row">
+                                <div>
+                                    <span class="contact-label">Mobile</span>
+                                    <a href="tel:+917054377992" class="contact-value">+91 7054377992</a>
+                                </div>
+                                <button type="button" class="copy-btn" data-copy="+91 7054377992" data-default-label="Copy">Copy</button>
+                            </div>
+                        </div>
+
+                        <div class="social-row">
+                            <a href="https://github.com/pratee2007" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a>
+                            <a href="https://www.linkedin.com/in/prateek-kumar-singh-58228b386/" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
+                            <a href="https://leetcode.com/u/prateek_93/" target="_blank" rel="noopener noreferrer" class="social-pill">LeetCode</a>
+                            <a href="https://www.instagram.com/_._prateek12/" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram</a>
+                            <button type="button" class="social-pill social-pill-btn" data-open-resume>Resume PDF</button>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-notice">
+                            Submitting this form opens your default email app with your message pre-filled to <strong>prateekkumarsingh321@gmail.com</strong>.
+                        </div>
+                        <div class="form-group">
+                            <label for="sender-name">Your Name</label>
+                            <input type="text" id="sender-name" name="name" placeholder="e.g. Ananya Sharma" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="sender-subject">Subject</label>
+                            <input type="text" id="sender-subject" name="subject" placeholder="Internship / Project collaboration" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="sender-msg">Message</label>
+                            <textarea id="sender-msg" name="message" rows="3" placeholder="Write a quick message..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Open Email App &amp; Send</button>
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Prateek Kumar Singh · Aligarh, UP · Built with clean HTML, CSS &amp; JS.</p>
+            <button type="button" class="footer-link-btn" data-open-resume>View Resume PDF</button>
+        </div>
+    </footer>
+
+    <!-- Floating Back-to-Top Button -->
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 15l-6-6-6 6"></path>
+        </svg>
+    </button>
+
+    <!-- Resume Preview Modal -->
+    <div class="modal-backdrop" id="resume-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+        <div class="modal-dialog surface-card">
+            <div class="modal-header">
+                <div>
+                    <h2 id="resume-modal-title">Prateek Kumar Singh — Resume</h2>
+                    <p>PDF Preview · B.Tech CSE (GLA University)</p>
+                </div>
+                <div class="modal-actions">
+                    <a href="assets/Prateek_Kumar_Singh_Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Open in Tab</a>
+                    <a href="assets/Prateek_Kumar_Singh_Resume.pdf" download="Prateek_Kumar_Singh_Resume.pdf" class="btn btn-primary btn-sm">Download PDF</a>
+                    <button type="button" class="modal-close" id="close-resume" aria-label="Close resume preview">✕</button>
+                </div>
+            </div>
+            <div class="modal-body">
+                <iframe src="assets/Prateek_Kumar_Singh_Resume.pdf#view=FitH" title="Prateek Kumar Singh Resume PDF"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
